@@ -1,5 +1,12 @@
 name: Continuous Integration
 
 on:
+  workflow_dispatch:
 
 jobs:
+  placeholder:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Workflow nog niet ingericht"
+
+# Placeholder text
