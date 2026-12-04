@@ -1,7 +1,10 @@
 from typing import Union
 from fastapi import FastAPI
+from app.directors.router import router as directors_router
 
 app = FastAPI()
+
+app.include_router(directors_router)
 
 @app.get("/")
 def read_root():
